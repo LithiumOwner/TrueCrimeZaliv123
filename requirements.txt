@@ -1,0 +1,39 @@
+# ─── Core ────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+requests>=2.31.0
+numpy>=1.24.0
+tqdm>=4.66.0
+
+# ─── LLM (OpenAI-compatible client для Ollama) ───────────────
+openai>=1.12.0
+
+# ─── TTS: Kokoro-82M ─────────────────────────────────────────
+# https://github.com/hexgrad/kokoro
+kokoro>=0.9.4
+# Kokoro зависимости (устанавливаются автоматически):
+# torch>=2.1.0  (нужен CUDA вариант для RTX 4060 Ti)
+# phonemizer>=3.2.1
+# misaki>=0.9.4
+
+# ─── Whisper (субтитры) ──────────────────────────────────────
+openai-whisper>=20231117
+# Whisper использует тот же torch что и Kokoro
+
+# ─── Видео / монтаж ──────────────────────────────────────────
+moviepy>=1.0.3
+# FFmpeg должен быть установлен системно (не через pip)
+# Windows: https://www.gyan.dev/ffmpeg/builds/
+# Путь добавить в PATH
+
+# ─── Изображения (thumbnail) ─────────────────────────────────
+Pillow>=10.0.0
+
+# ─── YouTube API ─────────────────────────────────────────────
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.0.0
+
+# ─── Опционально: ускорение ──────────────────────────────────
+# torch с CUDA (установить отдельно!):
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# (замените cu121 на вашу версию CUDA)
